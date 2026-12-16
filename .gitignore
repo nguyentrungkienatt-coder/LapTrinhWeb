@@ -1,0 +1,19 @@
+# Bảo vệ tệp nhạy cảm & thông tin cá nhân
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+secrets.*
+
+# Tệp tạm của hệ điều hành & Microsoft Office / WPS
+Thumbs.db
+Desktop.ini
+.DS_Store
+~$*
+*.tmp
+
+# Thư mục IDE / log cục bộ
+.vscode/
+.idea/
+*.log
