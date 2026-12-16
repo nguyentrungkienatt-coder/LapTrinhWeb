@@ -1,2 +1,0 @@
-Tệp mẫu kiểm tra hiển thị trong GitHub Desktop (Changes).
-Bạn có thể commit & push tệp này lên GitHub để xác nhận đồng bộ, hoặc xóa sau khi kiểm tra xong.
