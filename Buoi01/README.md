@@ -6,6 +6,6 @@
 - **Các đầu mục đã hoàn thiện:** Đã tạo repository nhóm chứa cấu trúc thư mục cơ bản, viết `README.md` mô tả cách chạy project ở local, và tạo trang `about.php` giới thiệu nhóm cùng đề tài dự kiến.
 
 ## 2. Phần Cá nhân
-- **Họ và tên:** Nguyễn Hữu Lâm — **MSSV:** `225002007`
+- **Họ và tên:** Nguyễn Trung Kiên  — **MSSV:** `225002005`
 - **Link repository cá nhân:** `https://github.com/LNG-07/bai-tap-thuc-hanh-php-nguyenlam`
 - **Các đầu mục đã hoàn thiện:** Đã chụp màn hình kiểm tra phiên bản PHP và MySQL, tạo repository trên GitHub chứa cấu trúc thư mục bài tập thực hành học phần (9 buổi), và tạo trang `about.php` giới thiệu bản thân cùng các dự án đã làm (bao gồm dự án lập trình web).
