@@ -2,7 +2,7 @@
 
 ## 1. Phần Nhóm (Nhóm 6)
 - **Đề tài dự kiến:** Chủ đề 2 — Hệ thống quản lý thư viện mini.
-- **Link repository nhóm:** `https://github.com/LNG-07/studenthub`
+- **Link repository nhóm:** `https://github.com/nguyentrungkienatt-coder/studenthub`
 - **Các đầu mục đã hoàn thiện:** Đã tạo repository nhóm chứa cấu trúc thư mục cơ bản, viết `README.md` mô tả cách chạy project ở local, và tạo trang `about.php` giới thiệu nhóm cùng đề tài dự kiến.
 
 ## 2. Phần Cá nhân
