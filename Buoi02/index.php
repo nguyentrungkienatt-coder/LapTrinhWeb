@@ -1,6 +1,36 @@
 <?php
-require_once 'hamtinh.php';
-$danhSachSinhVien = [
+function tinhDiemTongKet(float $a11, float $a12, float $a2): float {
+    $tongKet = ($a11 * 0.3) + ($a12 * 0.3) + ($a2 * 0.4);
+    return round($tongKet, 2); // Làm tròn 2 chữ số thập phân
+}
+function phanLoaiSinhVien(float $diemTongKet): string {
+    if ($diemTongKet >= 8) {
+        return "Giỏi";
+    } elseif ($diemTongKet >= 6.5) {
+        return "Khá";
+    } elseif ($diemTongKet >= 5) {
+        return "Trung bình";
+    } else {
+        return "Yếu";
+    }
+}
+function validateDiem($value, string $tenCot, array &$errors): ?float {
+    if ($value === '' || $value === null) {
+        $errors[] = "Vui lòng nhập điểm $tenCot.";
+        return null;
+    }
+    if (!is_numeric($value)) {
+        $errors[] = "Điểm $tenCot phải là số.";
+        return null;
+    }
+    $diem = (float)$value;
+    if ($diem < 0 || $diem > 10) {
+        $errors[] = "Điểm $tenCot phải nằm trong khoảng từ 0 đến 10.";
+        return null;
+    }
+    return $diem;
+}
+danhSachSinhVien = [
     [
         'name'  => 'Nguyễn Trung Kiên',
         'class' => 'CNTTD2025B',
@@ -52,6 +82,14 @@ $oldInput = [
     'A11'   => '',
     'A12'   => '',
     'A2'    => '',
+$errors = [];
+$ketQuaForm = null;
+$oldInput = [
+    'name'  => '',
+    'class' => '',
+    'A11'   => '',
+    'A12'   => '',
+    'A2'    => '',
 ];
 
 if ($_SERVER['REQUEST_METHOD'] === 'POST') {
@@ -66,13 +104,13 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     if ($oldInput['class'] === '') {
         $errors[] = "Vui lòng nhập tên lớp.";
     }
-
     $a11 = validateDiem($oldInput['A11'], 'A11', $errors);
     $a12 = validateDiem($oldInput['A12'], 'A12', $errors);
     $a2  = validateDiem($oldInput['A2'], 'A2', $errors);
     if (empty($errors)) {
         $tongKet  = tinhDiemTongKet($a11, $a12, $a2);
         $phanLoai = phanLoaiSinhVien($tongKet);
+
         $ketQuaForm = [
             'name'     => $oldInput['name'],
             'class'    => $oldInput['class'],
@@ -192,7 +230,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 </head>
 <body>
     <div class="container">
-        <h2>Yêu cầu 1: Danh sách 5 sinh viên</h2>
+        <h2>Yêu cầu 1: Danh sách 6 sinh viên</h2>
         <table>
             <thead>
                 <tr>
